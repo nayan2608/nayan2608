@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Nayan Ramani</h1>
-<h3 align="center">🚀 Software Engineer | Full Stack Developer | Python | FastAPI | Angular </h3>
+<h3 align="center">🚀 Software Engineer | Full Stack Developer </h3>
 
 <img align="right" alt="coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"> 
 
