@@ -1,57 +1,138 @@
+
 <h1 align="center">Hi 👋, I'm Nayan Ramani</h1>
-<h3 align="center">🚀 Software Engineer | Full Stack Developer </h3>
 
-<img align="right" alt="coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"> 
+<h3 align="center">
+  Software Engineer | Backend & Full Stack Developer | AI Engineer
+</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=nayan2608&label=Profile%20views&color=0e75b6&style=flat" alt="nayan2608" /> </p>
-
-- 📚 I am a computer engineering graduate at Dhirubhai Ambani Institute of information and communication technology
-- 🎯 I am a Tech and Coding enthusiast and Competitive Programmer.
-- 📫 How to reach me **nayanramani26@gmail.com**
-
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/nayanramani" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/linkedin.svg" alt="nayanramani" height="30" width="40" /></a>
-<a href="https://www.instagram.com/n.a.y.a.n._2608" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/instagram.svg" alt="nayanramani" height="30" width="40" /></a>
+<p align="center">
+  Building scalable applications, intelligent AI solutions,
+  and reliable backend systems.
 </p>
 
-<h3 align="left">Coding Profile:</h3>
-<p align="left">
-<a href="https://www.leetcode.com/ramani09" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/leetcode.svg" alt="ramani09" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/mrramani26" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="mrramani26" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://github.com/nayan2608">
+    <img src="https://komarev.com/ghpvc/?username=nayan2608&label=Profile%20Views&color=6366f1&style=flat" alt="Profile Views"/>
+  </a>
+  <a href="https://github.com/nayan2608?tab=followers">
+    <img src="https://img.shields.io/github/followers/nayan2608?label=Followers&style=flat&color=6366f1" alt="GitHub Followers"/>
+  </a>
 </p>
 
+---
 
-<h3 align="left">Languages:</h3>
-<p align="left">
-<a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a>
-</a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
+## 👨‍💻 About Me
+
+I'm a Software Engineer with 3+ years of experience
+building backend systems, full-stack applications,
+and API-driven solutions.
+
+I enjoy solving complex engineering problems and
+turning ideas into scalable, maintainable software.
+
+- 💻 Backend development with Python, FastAPI and Node.js.
+- 🌐 Full-stack development with React, Angular and TypeScript.
+- 🤖 Exploring AI Engineering, LLMs, RAG and Agentic AI.
+- 🧠 Interested in system design, data structures and algorithms.
+- ☁️ Experience with AWS, Docker and CI/CD pipelines.
+- 🚀 Always learning and building something new.
+
+📫 **Email:** nayanramani26@gmail.com
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,cpp" />
 </p>
 
-<h3 align="left">Technologies and Frameworks:</h3>
-<p align="left">
-<a href="https://www.w3schools.com/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> 
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> 
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> 
-<a href="https://react.dev/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="ReactJs" width="40" height="40"/> 
-<a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> 
-<a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Nodejs" width="40" height="40"/> 
-<a href="https://fastapi.tiangolo.com" target="_blank" rel="noreferrer"> <img src="https://avatars.githubusercontent.com/u/156354296?s=200&v=4" alt="fastapi" width="40" height="40"/> 
+### Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express" />
 </p>
 
-
-<h3 align="left">Database:</h3>
-<p align="left">
-<a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> 
-<a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a>
-<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> 
+### Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=react,angular,nextjs,html,css,tailwind" />
 </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=nayan2608&show_icons=true&locale=en&layout=compact&theme=radical" alt="nayan2608" /></p>
+### AI & Generative AI
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=nayan2608&show_icons=true&locale=en&theme=radical" alt="nayan2608" /></p>
+<p>
+  <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LangGraph-2D6A4F?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG-6C5CE7?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI%20Agents-0078D4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Vector%20Databases-FF6B35?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MCP-333333?style=for-the-badge" />
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=nayan2608&theme=radical" alt="nayan2608" /></p>
+- Retrieval-Augmented Generation (RAG)
+- Embeddings and Vector Search
+- Prompt Engineering and Structured Outputs
+- Tool Calling and Agentic Workflows
+- LLM API Integration
+
+### Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,mysql" />
+</p>
+
+### Cloud & DevOps
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,git,github,linux" />
+</p>
+
+---
+
+## 🚀 Areas of Interest
+
+- Backend Architecture & System Design
+- AI-powered Applications
+- Multi-Agent Systems
+- API Development & Integrations
+- Distributed Systems
+- Cloud Infrastructure
+
+---
+
+## 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://linkedin.com/in/nayanramani">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="40" />
+  </a>
+  <a href="https://github.com/nayan2608">
+    <img src="https://skillicons.dev/icons?i=github" width="40" />
+  </a>
+  <a href="mailto:nayanramani26@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="180em"
+    src="https://github-readme-stats.vercel.app/api?username=nayan2608&show_icons=true&theme=tokyonight&hide_border=true"
+    alt="GitHub Stats" />
+  <img height="180em"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=nayan2608&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nayan2608&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</p>
+
+---
+
+<p align="center">
+  <b>Building. Learning. Improving. 🚀</b>
+</p>
 
