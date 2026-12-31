@@ -2,7 +2,7 @@
 <h1 align="center">Hi 👋, I'm Nayan Ramani</h1>
 
 <h3 align="center">
-  Software Engineer | Backend & Full Stack Developer | AI Engineer
+  Senior Software Engineer | Backend & Full Stack Developer | AI Engineer
 </h3>
 
 <p align="center">
@@ -14,16 +14,13 @@
   <a href="https://github.com/nayan2608">
     <img src="https://komarev.com/ghpvc/?username=nayan2608&label=Profile%20Views&color=6366f1&style=flat" alt="Profile Views"/>
   </a>
-  <a href="https://github.com/nayan2608?tab=followers">
-    <img src="https://img.shields.io/github/followers/nayan2608?label=Followers&style=flat&color=6366f1" alt="GitHub Followers"/>
-  </a>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a Software Engineer with 3+ years of experience
+I'm a Software Engineer with 3.5+ years of experience
 building backend systems, full-stack applications,
 and API-driven solutions.
 
@@ -55,7 +52,7 @@ turning ideas into scalable, maintainable software.
 
 ### Frontend Development
 <p>
-  <img src="https://skillicons.dev/icons?i=react,angular,nextjs,html,css,tailwind" />
+  <img src="https://skillicons.dev/icons?i=angular,react,nextjs,html,css,tailwind" />
 </p>
 
 ### AI & Generative AI
@@ -109,7 +106,7 @@ turning ideas into scalable, maintainable software.
     <img src="https://skillicons.dev/icons?i=github" width="40" />
   </a>
   <a href="mailto:nayanramani26@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://skillicons.dev/icons?i=gmail" width="40" />
   </a>
 </p>
 
@@ -117,14 +114,14 @@ turning ideas into scalable, maintainable software.
 
 ## 📊 GitHub Statistics
 
-<p align="center">
+<!-- <p align="center">
   <img height="180em"
     src="https://github-readme-stats.vercel.app/api?username=nayan2608&show_icons=true&theme=tokyonight&hide_border=true"
     alt="GitHub Stats" />
   <img height="180em"
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=nayan2608&layout=compact&theme=tokyonight&hide_border=true"
     alt="Top Languages" />
-</p>
+</p> -->
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=nayan2608&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
