@@ -16,6 +16,8 @@
   </a>
 </p>
 
+<img align="right" alt="Coding animation" width="350" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"/>
+
 ---
 
 ## 👨‍💻 About Me
