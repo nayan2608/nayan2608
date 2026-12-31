@@ -20,9 +20,9 @@
 
 ## 👨‍💻 About Me
 
-<table border="0">
-<tr border="0">
-<td width="60%" valign="top" border="0">
+<table >
+<tr >
+<td width="60%" valign="top">
 
 I'm a Senior Software Engineer with 3.5+ years of experience building backend systems, full-stack applications, and API-driven solutions.
 
