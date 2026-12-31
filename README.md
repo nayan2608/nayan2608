@@ -16,27 +16,35 @@
   </a>
 </p>
 
-<img align="right" alt="Coding animation" width="350" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"/>
-
 ---
 
 ## 👨‍💻 About Me
 
-I'm a Software Engineer with 3.5+ years of experience
-building backend systems, full-stack applications,
-and API-driven solutions.
+<table>
+<tr>
+<td width="60%" valign="top">
 
-I enjoy solving complex engineering problems and
-turning ideas into scalable, maintainable software.
+I'm a Senior Software Engineer with 3.5+ years of experience building backend systems, full-stack applications, and API-driven solutions.
 
-- 💻 Backend development with Python, FastAPI and Node.js.
-- 🌐 Full-stack development with React, Angular and TypeScript.
-- 🤖 Exploring AI Engineering, LLMs, RAG and Agentic AI.
-- 🧠 Interested in system design, data structures and algorithms.
-- ☁️ Experience with AWS, Docker and CI/CD pipelines.
+I enjoy solving complex engineering problems and turning ideas into scalable, maintainable software.
+
+- 💻 Backend: Python, FastAPI and Node.js.
+- 🌐 Frontend: React, Angular and TypeScript.
+- 🤖 AI Engineering: LLMs, RAG and Agentic AI.
+- 🧠 System Design, DSA and problem-solving.
+- ☁️ AWS, Docker and CI/CD pipelines.
 - 🚀 Always learning and building something new.
 
 📫 **Email:** nayanramani26@gmail.com
+
+</td>
+<td width="40%" align="center" valign="middle">
+
+<img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" width="350" alt="Coding animation"/>
+
+</td>
+</tr>
+</table>
 
 ---
 
